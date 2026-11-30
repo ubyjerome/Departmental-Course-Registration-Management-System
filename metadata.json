@@ -1,0 +1,6 @@
+{
+  "name": "Departmental Course Registration Management System",
+  "description": "A responsive academic portal for the Department of Computer Science facilitating role-based course registration, management, and slip generation for Admins, Lecturers, and Students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

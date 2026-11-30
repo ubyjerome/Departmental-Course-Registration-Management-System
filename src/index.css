@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* Admin Theme */
+    --admin-primary: #14532D;
+    --admin-secondary: #FFFFFF;
+    --admin-accent: #166534;
+
+    /* Lecturer Theme */
+    --lecturer-primary: #16A34A;
+    --lecturer-secondary: #FFFFFF;
+    --lecturer-accent: #DCFCE7;
+
+    /* Student Theme */
+    --student-primary: #22C55E;
+    --student-secondary: #FFFFFF;
+    --student-accent: #F0FDF4;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  }
+  
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+}
+
+@media print {
+  /* Hide non-printable navigation, sidebar, and buttons when printing the slip */
+  .no-print {
+    display: none !important;
+  }
+  
+  .print-only {
+    display: block !important;
+  }
+  
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  
+  .print-slip-container {
+    box-shadow: none !important;
+    border: 1px solid #1e293b !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
